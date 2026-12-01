@@ -4,11 +4,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 November 2026 - To: 29 November 2026
+From: 23 November 2026 - To: 30 November 2026
 
-TypeScript   5 hrs 6 mins          █████████▒░░░░░░░░░░░░░░░   36.72 %
-Markdown     2 hrs 12 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.94 %
-Other        1 hr 43 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.43 %
+TypeScript   3 hrs 31 mins         ████████▒░░░░░░░░░░░░░░░░   33.77 %
+Other        1 hr 15 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.10 %
 ```
 
 <!--END_SECTION:waka-->
