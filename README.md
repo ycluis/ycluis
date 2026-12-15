@@ -4,12 +4,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 06 December 2026 - To: 13 December 2026
+From: 07 December 2026 - To: 14 December 2026
 
-Markdown     3 hrs 34 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.31 %
-TypeScript   2 hrs 55 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.81 %
-Bash         1 hr 26 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.19 %
-Terraform    1 hr 19 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.41 %
+TypeScript   3 hrs 31 mins         ███████▒░░░░░░░░░░░░░░░░░   28.83 %
+Markdown     2 hrs 56 mins         ██████░░░░░░░░░░░░░░░░░░░   24.11 %
+Other        1 hr 44 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.31 %
 ```
 
 <!--END_SECTION:waka-->
