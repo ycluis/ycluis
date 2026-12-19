@@ -4,11 +4,12 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 10 December 2026 - To: 17 December 2026
+From: 11 December 2026 - To: 18 December 2026
 
-Markdown     1 hr 35 mins          ████▓░░░░░░░░░░░░░░░░░░░░   19.30 %
-Terraform    1 hr 26 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.45 %
-Other        1 hr 21 mins          ████░░░░░░░░░░░░░░░░░░░░░   16.46 %
+Markdown     1 hr 29 mins          ████▓░░░░░░░░░░░░░░░░░░░░   19.21 %
+Terraform    1 hr 26 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.67 %
+TypeScript   1 hr 16 mins          ████░░░░░░░░░░░░░░░░░░░░░   16.44 %
+Other        1 hr 16 mins          ████░░░░░░░░░░░░░░░░░░░░░   16.38 %
 ```
 
 <!--END_SECTION:waka-->
